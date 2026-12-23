@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site is undergoing maintenance</title>
+<meta name="description" content="Site will be available soon. Thank you for your patience!">
+<meta property="og:site_name" content="Ocean Max Boats">
+<meta property="og:title" content="Site is undergoing maintenance">
+<meta property="og:description" content="Site will be available soon. Thank you for your patience!">
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=open-sans:400">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { height: 100%; }
+body {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  min-height: 100%;
+  background: #111 url("background.jpg") center / cover no-repeat fixed;
+  color: #fff;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 16px;
+  text-align: center;
+}
+body::before { content: ""; position: absolute; inset: 0; background: #111; opacity: .4; }
+header, main, footer { position: relative; padding-left: 10px; padding-right: 10px; }
+header { align-self: start; padding-top: 50px; padding-bottom: 30px; }
+h1 { font-size: 32px; font-weight: 400; }
+h2 { font-size: 45px; font-weight: 400; }
+main p { font-size: 14px; margin-bottom: 10px; }
+footer { align-self: end; height: 65px; }
+@media (max-width: 670px) { h2 { font-size: 24px; } }
+</style>
+</head>
+<body>
+<header><h1>Ocean Max Boats</h1></header>
+<main>
+<h2>Maintenance mode is on</h2>
+<p>Site will be available soon. Thank you for your patience!</p>
+</main>
+<footer>© Ocean Max Boats 2023</footer>
+</body>
+</html>
